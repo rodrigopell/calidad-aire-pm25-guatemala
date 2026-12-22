@@ -202,7 +202,12 @@ with tabs[3]:
                          color_continuous_scale="YlOrRd", zoom=8.7, map_style="open-street-map",
                          center={"lat": mapa["Lat"].mean(), "lon": mapa["Lon"].mean()},
                          labels={"Promedio_anual_disponible": "Promedio 2026"})
-    fig.update_traces(marker_size=18, textposition="top center")
+    fig.update_traces(marker_size=18, textposition="top center", textfont=dict(size=16, color="#111827"))
+    # Los puntos del mapa no admiten borde: un punto oscuro debajo hace de contorno.
+    borde = go.Scattermap(lat=mapa["Lat"], lon=mapa["Lon"], mode="markers", hoverinfo="skip", showlegend=False,
+                          marker=dict(size=23, color="#111827"))
+    fig.add_trace(borde)
+    fig.data = fig.data[::-1]
     mostrar(fig, 520)
     st.caption("Ubicación aproximada, leída de los mapas de los boletines. Color: promedio disponible de 2026.")
 
