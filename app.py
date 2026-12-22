@@ -200,6 +200,7 @@ with tabs[3]:
     fig = px.scatter_map(mapa, lat="Lat", lon="Lon", color="Promedio_anual_disponible", hover_name="Nombre",
                          text="Estacion", hover_data={"Escala": True, "Lat": False, "Lon": False},
                          color_continuous_scale="YlOrRd", zoom=8.7, map_style="open-street-map",
+                         center={"lat": mapa["Lat"].mean(), "lon": mapa["Lon"].mean()},
                          labels={"Promedio_anual_disponible": "Promedio 2026"})
     fig.update_traces(marker_size=18, textposition="top center")
     mostrar(fig, 520)

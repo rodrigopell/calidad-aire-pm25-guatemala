@@ -7,6 +7,8 @@ de 2026): 1,680 registros de 6 estaciones.
 **Autor:** Rodrigo Alejandro Pellecer Godoy, Ingeniero Ambiental ·
 [LinkedIn](https://www.linkedin.com/in/rodrigo-pellecer/) · [GitHub](https://github.com/rodrigopell)
 
+**App en línea:** <https://calidad-aire-pm25-guatemala-hwrmkl5ioqnkaayoejrnh7.streamlit.app>
+
 ![Vista pública de la app: promedios mensuales y anuales por estación](docs/app.png)
 
 ## Resultados
