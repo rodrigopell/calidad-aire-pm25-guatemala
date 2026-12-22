@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.streamlit/secrets.toml
+
+# La base completa, los boletines y los Excel no se publican
+*.pdf
+*.zip
+*.xlsx
+marn_pm25_diario_*.csv
+C_A_GT/
